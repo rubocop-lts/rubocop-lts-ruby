@@ -1,23 +1,4 @@
 {
-  "- [kc] kettle-jem/prepare: updated 6 project files:\n- dependencies (6)": [
-    {
-      "file": "CHANGELOG.md",
-      "lines": [
-        60,
-        126,
-        142
-      ]
-    }
-  ],
-  "- dependencies (2)\n- other (2)": [
-    {
-      "file": "CHANGELOG.md",
-      "lines": [
-        109,
-        130
-      ]
-    }
-  ],
   "- ruby: \"ruby\"\nappraisal: \"current\"": [
     {
       "file": ".github/workflows/current.yml",
