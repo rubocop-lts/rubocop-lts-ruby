@@ -78,7 +78,8 @@ def local_gem_satisfies?(gem_name, requirements, dev_root)
 
   # Parse version from gemspec
   spec = Gem::Specification.load(gemspec_path)
-  return false unless spec&.version
+  return false unless spec
+  return false unless spec.version
 
   # Check if version satisfies all requirements
   requirements.all? do |req|
@@ -111,6 +112,7 @@ platform :mri do
     vendored_gems_env: "VENDORED_GEMS",
     vendor_gem_dir_env: "VENDOR_GEM_DIR",
     debug_env: "RUBOCOP_LTS_DEBUG",
-    root: ["src", "my", "rubocop-lts"]
+    root: ["src", "my", "rubocop-lts"],
+    relative_paths: true
   )
 end
